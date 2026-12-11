@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/v/laravel-mqtt?style=flat&amp;color=f9741a" alt="Version"></a>
-  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/d/laravel-mqtt?style=flat&amp;color=f9741a" alt="Downloads"></a>
-  <a href="https://docs.rs/laravel-mqtt"><img src="https://img.shields.io/docsrs/laravel-mqtt?style=flat&amp;color=f9741a" alt="Documentation"></a>
-  <a href="https://github.com/y0f/laravel-mqtt/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/y0f/laravel-mqtt/ci.yml?branch=main&amp;label=CI&amp;style=flat" alt="CI"></a>
-  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/msrv/laravel-mqtt?style=flat&amp;color=f9741a" alt="Minimum Rust version"></a>
-  <a href="https://github.com/y0f/laravel-mqtt/blob/main/LICENSE"><img src="https://img.shields.io/crates/l/laravel-mqtt?style=flat&amp;color=f9741a" alt="License"></a>
-  <a href="https://github.com/y0f/laravel-mqtt/stargazers"><img src="https://img.shields.io/github/stars/y0f/laravel-mqtt?style=flat&amp;color=f9741a" alt="Stars"></a>
+  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/v/laravel-mqtt?color=f9741a" alt="Version"></a>
+  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/d/laravel-mqtt?color=f9741a" alt="Downloads"></a>
+  <a href="https://docs.rs/laravel-mqtt"><img src="https://img.shields.io/docsrs/laravel-mqtt?color=f9741a" alt="Documentation"></a>
+  <a href="https://github.com/y0f/laravel-mqtt/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/y0f/laravel-mqtt/ci.yml?branch=main&amp;label=CI" alt="CI"></a>
+  <a href="https://crates.io/crates/laravel-mqtt"><img src="https://img.shields.io/crates/msrv/laravel-mqtt?color=f9741a" alt="Minimum Rust version"></a>
+  <a href="https://github.com/y0f/laravel-mqtt/blob/main/LICENSE"><img src="https://img.shields.io/crates/l/laravel-mqtt?color=f9741a" alt="License"></a>
+  <a href="https://github.com/y0f/laravel-mqtt/stargazers"><img src="https://img.shields.io/github/stars/y0f/laravel-mqtt?color=f9741a" alt="Stars"></a>
 </p>
 
 <p align="center">

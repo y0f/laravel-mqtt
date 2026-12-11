@@ -1,0 +1,29 @@
+[package]
+name = "laravel-mqtt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Publish and subscribe to MQTT topics from Laravel Rust."
+license = "MIT"
+repository = "https://github.com/y0f/laravel-mqtt"
+keywords = ["laravel", "mqtt", "iot", "pubsub", "messaging"]
+categories = ["web-programming", "network-programming"]
+include = ["src/**", "README.md", "LICENSE"]
+
+[dependencies]
+bytes = "1"
+laravel-rust = { version = "0.3", default-features = false }
+rumqttc-v4-next = { version = "0.34", default-features = false, features = ["use-rustls-aws-lc"] }
+serde = "1"
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt", "sync", "time"] }
+tracing = "0.1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["io-util", "net"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

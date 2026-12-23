@@ -17,10 +17,10 @@ cargo metadata --format-version 1 | jq -r '.packages[] | select(.name == "larave
 - Add `MqttServiceProvider` once. Another one replaces the subscriptions of the first.
 - Inject `Inject<Mqtt>` in request handlers and jobs. Publishing connects by itself.
 
-## Critical Footguns
+## Footguns
 
 - Handlers run one at a time. Dispatch a queued job for anything slow, and for anything that needs a retry, because a message whose handler fails isn't delivered again.
-- Nothing is received unless `mqtt:listen` runs, with one process per connection.
+- Nothing is received unless `mqtt:listen` runs. A process listens to one connection, so each connection needs its own.
 - Different filters on one connection must not overlap, such as `sensors/#` and `sensors/+`. The application doesn't boot otherwise. Subscribe several handlers to the same filter instead.
 - `Publish` does nothing until awaited.
 - The default, `QoS::AtMostOnce`, doesn't confirm that the broker received the message.
